@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 # AI crawlers are welcome on the public pages and the Markdown mirror (llms.txt). Same policy on
-# protechtus.com, pittsjay.com and usesextant.com; see C:/Tools/protechtus/seo/README.md.
+# protechtus.com, pittsjay.com and usesextant.com share this policy.
 User-agent: GPTBot
 Allow: /
 User-agent: ClaudeBot
